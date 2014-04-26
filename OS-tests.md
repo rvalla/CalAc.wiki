@@ -1,5 +1,3 @@
-OS tests
---------
 As **CalAc** is written in Java can run on OS X, Windows and Linux. To enhance its GUI, small corrections were made for each platform. The program has been tested on the following systems:
 
 JRE | Operative System | Java vendor
