@@ -9,5 +9,5 @@
 The program shows the position over the fingerboard and the distance from the nut for each tone, also calculates
 the distance to be covered by player's hand.
 
-[About the software features](https://github.com/rvalla/CalAc/wiki/About-software-features)
+[About the software features](https://github.com/rvalla/CalAc/wiki/About-software-features)  
 [How to use it](https://github.com/rvalla/CalAc/wiki/How-to-use-it)

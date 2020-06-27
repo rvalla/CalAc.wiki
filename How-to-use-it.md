@@ -4,7 +4,7 @@ After opening **CalAc** you will see a keyboard on the right to select the notes
 the notes are assigned to the strings in order (the first note will be draw in the IV string).  
 is a free software for orchestral string instrument's chord evaluation (violin, viola and cello).
 
-![Interface](https://github.com/rvalla/CalAc/blob/master/assets/img/calac_01_.png)
+![Interface](https://github.com/rvalla/CalAc/blob/master/assets/img/calac_01.png)
 
 ### Reading the points
 First of all you need to select the instrument (it can be a violin, a viola or a cello). Then, when you
